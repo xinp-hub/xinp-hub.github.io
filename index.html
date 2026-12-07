@@ -19,7 +19,7 @@
         if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t;
       } catch {}
     </script>
-    <link rel="stylesheet" href="./style.css" />
+    <link rel="stylesheet" href="./style.css?v=f8b6a8ce" />
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
@@ -119,12 +119,17 @@
             </svg>
           </figure>
         </div>
-        <ul class="stats">
-          <li><strong>15+</strong><span>years in transportation and civil infrastructure</span></li>
-          <li><strong>20</strong><span>conference talks and webinars</span></li>
-          <li><strong>8</strong><span>papers and professional articles</span></li>
-          <li><strong>1</strong><span>open-source toolkit: pyDIGGS</span></li>
-        </ul>
+        <div class="seen">
+          <p>Presented with and served on</p>
+          <ul>
+            <li>Transportation Research Board</li>
+            <li>FHWA A-GaME</li>
+            <li>ASCE Geo-Institute</li>
+            <li>Deep Foundations Institute</li>
+            <li>STGEC</li>
+            <li>SWGEC</li>
+          </ul>
+        </div>
         <p class="pillars-line">Digital Delivery <span>/</span> Digital Twins &amp; BIM <span>/</span> DIGGS Data Standards</p>
       </section>
 
@@ -397,7 +402,7 @@
         buttons.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.themeChoice === choice)));
       show(root.dataset.theme ?? 'system');
       // Reveal sections as they scroll into view (skipped when the visitor prefers reduced motion).
-      const targets = document.querySelectorAll('main section > .wrap > *, main section.wrap > *, .hero-grid, .stats');
+      const targets = document.querySelectorAll('main section > .wrap > *, main section.wrap > *, .hero-grid, .seen');
       if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
         const io = new IntersectionObserver(
           (entries) =>
