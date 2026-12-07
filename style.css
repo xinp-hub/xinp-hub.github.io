@@ -1050,3 +1050,7 @@ h1.name .cred {
   font-size: 1rem;
   letter-spacing: -0.01em;
 }
+
+h1.name .cred {
+  margin-left: 0.15em;
+}
