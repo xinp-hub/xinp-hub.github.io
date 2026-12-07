@@ -397,12 +397,13 @@ h4 {
 /* Sections on the page background */
 #solutions,
 #focus,
+#open,
 #ai,
 #work,
 #about {
   padding-top: clamp(4rem, 9vw, 7rem);
 }
-#ai {
+#open {
   padding-bottom: clamp(4rem, 9vw, 7rem);
 }
 .pillars-line {
@@ -1053,4 +1054,41 @@ h1.name .cred {
 
 h1.name .cred {
   margin-left: 0.15em;
+}
+
+/* Open source in the era of AI */
+.answer {
+  margin: 2rem 0 0;
+  font-size: clamp(1.5rem, 3.4vw, 2.5rem);
+  font-weight: 900;
+  letter-spacing: -0.035em;
+  line-height: 1.1;
+  color: var(--accent-text);
+}
+.tiles.three {
+  margin-top: 2rem;
+  grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr));
+}
+.bridge {
+  margin: 2rem 0 0;
+  font-size: clamp(1.125rem, 2.2vw, 1.5rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.3;
+}
+.bridge a {
+  text-decoration: underline;
+  text-decoration-color: var(--accent);
+  text-decoration-thickness: 3px;
+  text-underline-offset: 0.25em;
+}
+.bridge a::after {
+  content: ' \2193';
+  color: var(--accent-text);
+}
+@media (max-width: 60rem) {
+  .nav nav {
+    gap: 0.875rem;
+    font-size: 0.875rem;
+  }
 }
