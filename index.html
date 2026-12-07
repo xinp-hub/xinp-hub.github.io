@@ -23,6 +23,28 @@
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+      <defs>
+        <g id="i-globe"><circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18" /></g>
+        <g id="i-bolt"><path d="M13 2 5 13.5h6L10 22l9-12h-6z" /></g>
+        <g id="i-scan"><path d="M7 3h7l5 5v13H7zM14 3v5h5" /><path d="M10 13h6M10 17h4" /></g>
+        <g id="i-layers"><path d="m12 3 9 5-9 5-9-5zM3 12.5l9 5 9-5M3 17l9 5 9-5" /></g>
+        <g id="i-check"><path d="M12 3 4.5 6v6c0 4.5 3.2 7.8 7.5 9 4.3-1.2 7.5-4.5 7.5-9V6z" /><path d="m8.8 12 2.4 2.4 4.2-4.6" /></g>
+        <g id="i-drop"><path d="M12 3c3.5 4.2 6 7.3 6 10.3a6 6 0 0 1-12 0C6 10.3 8.5 7.2 12 3z" /></g>
+        <g id="i-phone"><rect x="7" y="2.5" width="10" height="19" rx="2.5" /><path d="M10.5 18.5h3" /></g>
+        <g id="i-spark"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M18 6l-2.5 2.5M8.5 15.5 6 18" /><circle cx="12" cy="12" r="2.5" /></g>
+        <g id="i-route"><circle cx="5.5" cy="18" r="2.5" /><circle cx="18.5" cy="6" r="2.5" /><path d="M8 18h6a4 4 0 0 0 0-8h-4a4 4 0 0 1 0-8h6" transform="translate(0 2)" /></g>
+        <g id="i-cube"><path d="m12 2.5 8.5 4.8v9.4L12 21.5l-8.5-4.8V7.3zM3.5 7.3 12 12l8.5-4.7M12 12v9.5" /></g>
+        <g id="i-code"><path d="m8.5 7-5 5 5 5M15.5 7l5 5-5 5M13.5 4.5l-3 15" /></g>
+        <g id="i-chart"><path d="M4 20V4M4 20h16" /><path d="m7.5 15 3.5-4 3 2.5 4.5-6" /></g>
+        <g id="i-gear"><circle cx="12" cy="12" r="3" /><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M18.7 5.3l-2.1 2.1M7.4 16.6l-2.1 2.1" /></g>
+        <g id="i-chat"><path d="M4 5h16v11H9.5L5 20v-4H4z" /><path d="M8.5 9.5h7M8.5 12.5h4.5" /></g>
+        <g id="i-swap"><path d="M4 8h14l-3.5-3.5M20 16H6l3.5 3.5" /></g>
+        <g id="i-diff"><path d="M6 3v12a3 3 0 0 0 3 3h3M18 21V9a3 3 0 0 0-3-3h-3" /><circle cx="6" cy="3.5" r="0.1" /><path d="m9.5 15.5 2.5 2.5-2.5 2.5M14.5 8.5 12 6l2.5-2.5" /></g>
+        <g id="i-lock"><rect x="5" y="11" width="14" height="9.5" rx="2" /><path d="M8 11V8a4 4 0 0 1 8 0v3" /></g>
+        <g id="i-table"><rect x="3.5" y="4.5" width="17" height="15" rx="2" /><path d="M3.5 9.5h17M3.5 14.5h17M9.5 4.5v15" /></g>
+      </defs>
+    </svg>
 
     <header class="nav">
       <a class="brand" href="#top">Xin Peng<span>.</span></a>
@@ -43,103 +65,92 @@
 
     <main id="main">
       <section class="hero" id="top">
-        <h1 class="name">Xin Peng<span class="cred">, Ph.D., P.E.</span></h1>
-        <p class="role">Geotechnical Engineer <span>&amp;</span> Digital Innovation Lead</p>
-        <p class="statement">Custom, <em>AI-powered</em> digital solutions for ground engineering.</p>
+        <div class="hero-grid">
+          <div>
+            <h1 class="name"><span class="nw">Xin Peng</span><span class="cred">, Ph.D., P.E.</span></h1>
+            <p class="role">Geotechnical Engineer <span>&amp;</span> Digital Innovation Lead</p>
+            <p class="statement">Custom, <em>AI-powered</em> digital solutions for ground engineering.</p>
+            <p class="lead">
+              Built around each client’s real problem and long-term vision, on open standards that outlast
+              any one software.
+            </p>
+            <p class="actions">
+              <a class="btn primary" href="#solutions">See what I build</a>
+              <a class="btn" href="#pydiggs">pyDIGGS</a>
+              <a class="btn" href="https://www.linkedin.com/in/xpeng-phd-ut/">LinkedIn</a>
+            </p>
+          </div>
+          <figure class="strata" aria-label="A borehole becomes structured data, a 3D model and AI-ready records">
+            <svg viewBox="0 0 420 460" role="img" aria-hidden="true">
+              <!-- borehole column -->
+              <g class="col">
+                <rect x="40" y="30" width="86" height="64" class="l1" />
+                <rect x="40" y="94" width="86" height="92" class="l2" />
+                <rect x="40" y="186" width="86" height="58" class="l3" />
+                <rect x="40" y="244" width="86" height="110" class="l4" />
+                <rect x="40" y="354" width="86" height="76" class="l5" />
+                <rect x="40" y="30" width="86" height="400" class="frame" />
+                <g class="ticks">
+                  <path d="M30 30h10M30 94h10M30 186h10M30 244h10M30 354h10M30 430h10" />
+                </g>
+                <g class="dots">
+                  <circle cx="83" cy="62" r="5" /><circle cx="83" cy="140" r="5" /><circle cx="83" cy="215" r="5" />
+                  <circle cx="83" cy="299" r="5" /><circle cx="83" cy="392" r="5" />
+                </g>
+              </g>
+              <!-- connectors -->
+              <g class="flow">
+                <path d="M88 62C170 62 170 76 232 76" /><path d="M88 140C170 140 170 76 232 76" />
+                <path d="M88 215C170 215 170 230 232 230" /><path d="M88 299C170 299 170 230 232 230" />
+                <path d="M88 392C170 392 170 384 232 384" />
+              </g>
+              <!-- outputs -->
+              <g class="out">
+                <rect x="232" y="36" width="178" height="80" rx="14" />
+                <text x="252" y="68" class="t1">Structured data</text>
+                <text x="252" y="92" class="t2">&lt;/&gt; DIGGS · AGS</text>
+                <rect x="232" y="190" width="178" height="80" rx="14" />
+                <text x="252" y="222" class="t1">Digital twin</text>
+                <text x="252" y="246" class="t2">3D · GIS · BIM</text>
+                <rect x="232" y="344" width="178" height="80" rx="14" class="hot" />
+                <text x="252" y="376" class="t1 on">AI-ready</text>
+                <text x="252" y="400" class="t2 on">checked · automated</text>
+              </g>
+            </svg>
+          </figure>
+        </div>
+        <ul class="stats">
+          <li><strong>15+</strong><span>years in transportation and civil infrastructure</span></li>
+          <li><strong>20</strong><span>conference talks and webinars</span></li>
+          <li><strong>8</strong><span>papers and professional articles</span></li>
+          <li><strong>1</strong><span>open-source toolkit: pyDIGGS</span></li>
+        </ul>
         <p class="pillars-line">Digital Delivery <span>/</span> Digital Twins &amp; BIM <span>/</span> DIGGS Data Standards</p>
-        <p class="lead">
-          I design and build digital solutions around a client’s real problem: shaped by how their engineers
-          work today, and by where the organization wants to be in ten years. Each one is tailored, not
-          off the shelf, and built on open standards so it keeps its value as needs and software change.
-        </p>
-        <p class="actions">
-          <a class="btn primary" href="#solutions">See what I build</a>
-          <a class="btn" href="#pydiggs">pyDIGGS</a>
-          <a class="btn" href="https://www.linkedin.com/in/xpeng-phd-ut/">LinkedIn</a>
-        </p>
-        <dl class="facts">
-          <div>
-            <dt>Experience</dt>
-            <dd>15+ years in transportation and civil infrastructure</dd>
-          </div>
-          <div>
-            <dt>Clients served</dt>
-            <dd>Transportation agencies, landfill operators, power utilities, international teams</dd>
-          </div>
-          <div>
-            <dt>Credentials</dt>
-            <dd>Ph.D., Professional Engineer</dd>
-          </div>
-          <div>
-            <dt>Open source</dt>
-            <dd>Co-lead and maintainer of pyDIGGS</dd>
-          </div>
-        </dl>
       </section>
 
       <section class="wrap" id="solutions" aria-labelledby="solutions-title">
         <p class="eyebrow">Solutions</p>
         <h2 id="solutions-title">Built for the problem, not pulled from a shelf.</h2>
-        <p class="lead narrow">
-          I am an engineer who builds the whole solution: the data model, the application, the automation and
-          the AI inside it, and the training that makes a team its owner.
-        </p>
 
-        <h3>How I work</h3>
         <ol class="steps">
-          <li>
-            <h4>Start with the challenge</h4>
-            <p>Sit with the engineers and the decision makers, and find where time, quality or money is really being lost.</p>
-          </li>
-          <li>
-            <h4>Design for the long term</h4>
-            <p>Fit the solution to the organization’s vision and to open standards, so it grows with them and is not tied to one vendor.</p>
-          </li>
-          <li>
-            <h4>Build, pilot, adjust</h4>
-            <p>Deliver a working tool early, test it with real projects across teams, and reshape it as needs evolve.</p>
-          </li>
-          <li>
-            <h4>Hand over capability</h4>
-            <p>Document it, train the people who will use it, and keep engineers responsible for every technical decision.</p>
-          </li>
+          <li><h4>Start with the challenge</h4><p>Find where time, quality or money is really lost.</p></li>
+          <li><h4>Design for the long term</h4><p>Fit the client’s vision and open standards. No lock-in.</p></li>
+          <li><h4>Build, pilot, adjust</h4><p>A working tool early, reshaped as needs evolve.</p></li>
+          <li><h4>Hand over capability</h4><p>Train the team. Engineers keep the decisions.</p></li>
         </ol>
 
         <h3>What I have built</h3>
-        <ul class="cards plain wide">
-          <li>
-            <h4>A public geotechnical data exchange portal</h4>
-            <p>For a state transportation agency: statewide subsurface data, open to the public and ready for digital project delivery.</p>
-          </li>
-          <li>
-            <h4>Data-accelerated foundation design</h4>
-            <p>Design parameters and deep foundation analysis drawn straight from managed data, taking the work from days to seconds.</p>
-          </li>
-          <li>
-            <h4>AI-assisted document digitization</h4>
-            <p>Decades of paper and PDF records read into structured data and brought together with other sources for engineering review.</p>
-          </li>
-          <li>
-            <h4>A web platform for site characterization</h4>
-            <p>A DIGGS-compliant application for interactive visualization, interpretation and foundation analysis on major highway and bridge programs.</p>
-          </li>
-          <li>
-            <h4>Digital construction quality assurance</h4>
-            <p>Rules and tools that check geoconstruction records as they are made, replacing after-the-fact review.</p>
-          </li>
-          <li>
-            <h4>Leachate data management for landfills</h4>
-            <p>Operational data organized into a system that supports day-to-day landfill decisions.</p>
-          </li>
-          <li>
-            <h4>Field data capture</h4>
-            <p>An application for boring documentation that improved consistency and cut manual data-handling errors.</p>
-          </li>
-          <li>
-            <h4>Machine learning for site characterization</h4>
-            <p>Automated interpretation with spatial variability and model uncertainty assessed, to support design decisions.</p>
-          </li>
+        <ul class="tiles">
+          <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-globe" /></svg><h4>Public data exchange portal</h4><p>A state agency’s subsurface data, open for digital project delivery.</p></li>
+          <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-bolt" /></svg><h4>Data-accelerated foundation design</h4><p>Design parameters from managed data: days to seconds.</p></li>
+          <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-scan" /></svg><h4>AI document digitization</h4><p>Decades of paper and PDF records turned into structured data.</p></li>
+          <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-layers" /></svg><h4>Site characterization platform</h4><p>DIGGS-compliant web app used on major highway and bridge programs.</p></li>
+          <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check" /></svg><h4>Digital construction QA</h4><p>Rules that check records as they are made.</p></li>
+          <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-drop" /></svg><h4>Landfill leachate data</h4><p>Operational data organized for day-to-day decisions.</p></li>
+          <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-phone" /></svg><h4>Field data capture</h4><p>Consistent boring records, fewer handling errors.</p></li>
+          <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chart" /></svg><h4>Machine learning for site data</h4><p>Automated interpretation with uncertainty assessed.</p></li>
         </ul>
+        <p class="fine">For transportation agencies, landfill operators, power utilities and international teams.</p>
       </section>
 
       <section class="wrap" id="focus" aria-labelledby="focus-title">
@@ -147,37 +158,33 @@
         <h2 id="focus-title">Three areas I build in.</h2>
         <ol class="pillars">
           <li>
-            <span class="no">01</span>
+            <span class="badge"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-route" /></svg></span>
             <h3>Digital Delivery</h3>
             <p class="say">From the drill rig to the design model without retyping.</p>
             <ul>
-              <li>Statewide geotechnical data management and design workflows for a state transportation agency, aligned with AASHTO LRFD</li>
-              <li>A public data exchange portal that opens an agency’s subsurface data for digital project delivery</li>
-              <li>Software-agnostic data management, so the data survives a change of logging or database software</li>
-              <li>Data-accelerated deep foundation design that takes design-parameter work from days to seconds</li>
-              <li>Field-data applications and rules-based QA/QC that catch errors where they are made</li>
+              <li>Statewide data and design workflows aligned with AASHTO LRFD</li>
+              <li>Software-agnostic data that survives a change of tools</li>
+              <li>Rules-based QA/QC where errors are made</li>
             </ul>
           </li>
           <li>
-            <span class="no">02</span>
+            <span class="badge"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-cube" /></svg></span>
             <h3>Digital Twins &amp; BIM</h3>
             <p class="say">The subsurface belongs in the project model.</p>
             <ul>
-              <li>CPT, laboratory, LiDAR and geophysical data brought together in one spatial picture for engineering review</li>
-              <li>Web applications for interactive visualization and interpretation of subsurface data</li>
-              <li>Bentley Accredited iTwin Developer (Associate)</li>
-              <li>Python, JavaScript, SQL and GIS, used alongside the geotechnical tools engineers already rely on</li>
+              <li>CPT, lab, LiDAR and geophysics in one spatial picture</li>
+              <li>Interactive web visualization and interpretation</li>
+              <li>Bentley Accredited iTwin Developer</li>
             </ul>
           </li>
           <li>
-            <span class="no">03</span>
+            <span class="badge"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-code" /></svg></span>
             <h3>DIGGS Data Standards</h3>
             <p class="say">An open standard is only useful if software agrees on it.</p>
             <ul>
-              <li>Co-lead and maintainer of pyDIGGS, listed on the <a href="https://www.geoinstitute.org/special-projects/diggs/development" rel="noopener">ASCE Geo-Institute DIGGS development page</a></li>
-              <li>Member, ASCE Geo-Institute DIGGS Working Group</li>
-              <li>Designed and built a DIGGS-compliant platform used for site characterization and foundation analysis on major highway and bridge programs</li>
-              <li>DIGGS and AGS exchange, validation and conversion in day-to-day project use</li>
+              <li>Co-lead and maintainer of pyDIGGS, listed on the <a href="https://www.geoinstitute.org/special-projects/diggs/development" rel="noopener">ASCE Geo-Institute DIGGS page</a></li>
+              <li>ASCE Geo-Institute DIGGS Working Group member</li>
+              <li>DIGGS and AGS exchange in day-to-day project use</li>
             </ul>
           </li>
         </ol>
@@ -186,27 +193,12 @@
       <section class="wrap" id="ai" aria-labelledby="ai-title">
         <p class="eyebrow">AI and automation</p>
         <h2 id="ai-title">AI where it earns its place.</h2>
-        <p class="lead narrow">
-          Useful AI in geotechnical work starts with data that is structured and checked. I apply it to the
-          slow, error-prone steps and keep the engineer responsible for every technical decision.
-        </p>
-        <ul class="cards plain">
-          <li>
-            <h4>Document digitization</h4>
-            <p>AI-assisted reading of legacy boring logs and reports into structured records, reviewed by engineers before use.</p>
-          </li>
-          <li>
-            <h4>Prediction</h4>
-            <p>Machine-learning models that support geotechnical design decisions, with spatial variability and model uncertainty assessed automatically.</p>
-          </li>
-          <li>
-            <h4>Workflow automation</h4>
-            <p>Repeatable design-parameter, QA/QC and reporting workflows that cut manual effort and rework across teams.</p>
-          </li>
-          <li>
-            <h4>AI-ready tools</h4>
-            <p>pyDIGGS includes a server that lets AI assistants validate a DIGGS file and read its boreholes, samples and tests, read-only.</p>
-          </li>
+        <p class="lead narrow">Structured, checked data first. Then AI on the slow, error-prone steps, with the engineer responsible for every decision.</p>
+        <ul class="tiles four">
+          <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-scan" /></svg><h4>Document digitization</h4><p>Legacy logs and reports into structured records.</p></li>
+          <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chart" /></svg><h4>Prediction</h4><p>Machine learning that supports design decisions.</p></li>
+          <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-gear" /></svg><h4>Workflow automation</h4><p>Repeatable design, QA/QC and reporting.</p></li>
+          <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chat" /></svg><h4>AI-ready tools</h4><p>pyDIGGS lets AI assistants read and check DIGGS files.</p></li>
         </ul>
       </section>
 
@@ -217,84 +209,49 @@
           <p class="big">
             One toolkit for DIGGS, the open standard for exchanging geotechnical and geoenvironmental data.
           </p>
+          <p class="vision">
+            A borehole log should mean the same thing in every program that opens it. pyDIGGS is the free,
+            offline check that makes that practical.
+          </p>
 
-          <div class="split">
-            <div>
-              <h3>The vision</h3>
-              <p>
-                A borehole log should mean the same thing in every program that opens it. DIGGS makes that
-                possible on paper. It only works in practice when software reads and writes the standard the
-                same way, and when anyone can check that it does.
-              </p>
-              <p>
-                pyDIGGS is built to be that shared check: free, offline, and usable from wherever engineering
-                software already runs, so that owners, consultants, laboratories and software vendors can
-                exchange ground data without retyping it or wondering what was lost.
-              </p>
+          <div class="pipe" role="img" aria-label="A DIGGS or AGS4 file goes into pyDIGGS, which validates, reads, converts and compares it, and gives findings, data frames, GIS layers and converted files">
+            <div class="pipe-col">
+              <span class="pipe-label">In</span>
+              <span class="node">DIGGS 2.5.a · 2.6 · 3.0</span>
+              <span class="node">AGS4</span>
             </div>
-            <pre class="code" aria-label="Install pyDIGGS and validate a file"><code><span class="c"># install, then check a file</span>
-pip install pydiggs
-pydiggs validate BH-01.xml</code></pre>
+            <div class="pipe-core">
+              <span class="pipe-label">pyDIGGS</span>
+              <code>pip install pydiggs</code>
+              <code>pydiggs validate BH-01.xml</code>
+            </div>
+            <div class="pipe-col">
+              <span class="pipe-label">Out</span>
+              <span class="node">Findings · JSON · SARIF</span>
+              <span class="node">Data frames · GIS layers</span>
+              <span class="node">Converted files</span>
+            </div>
           </div>
 
-          <h3>What it does today</h3>
-          <ul class="cards">
-            <li>
-              <h4>Validate</h4>
-              <p>
-                Checks a DIGGS file against the schema, the standard dictionaries, Schematron business rules
-                and context rules, for DIGGS 2.5.a, 2.6 and 3.0.0. Findings come as text, JSON or SARIF.
-              </p>
-            </li>
-            <li>
-              <h4>Read</h4>
-              <p>
-                Turns a file into boreholes, samples, tests and result tables as Python objects, JSON, pandas
-                or polars data frames, and GIS layers. The shape is the same whichever DIGGS version the file
-                uses.
-              </p>
-            </li>
-            <li>
-              <h4>Convert</h4>
-              <p>
-                Reads, writes and checks AGS4 files, and converts between AGS4 and DIGGS in both directions,
-                reporting everything that could not be carried across.
-              </p>
-            </li>
-            <li>
-              <h4>Compare</h4>
-              <p>
-                Lists the boreholes, samples, tests and values added, removed or changed between two files,
-                whatever the element order or number formatting. A change of unit is always reported.
-              </p>
-            </li>
-            <li>
-              <h4>Test other software <span class="tag">Preview</span></h4>
-              <p>
-                A conformance suite that sets a challenge, grades the file a program exports or imports, and
-                writes evidence anyone can re-run. It is self-testing, not a certification.
-              </p>
-            </li>
-            <li>
-              <h4>Safe by default</h4>
-              <p>
-                Every file is treated as untrusted input. It runs offline, refuses external entities and
-                network access while parsing, and can run inside a web page so the file never leaves the
-                user’s machine.
-              </p>
-            </li>
+          <ul class="tiles on-band">
+            <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check" /></svg><h4>Validate</h4><p>Schema, dictionaries, business rules and context checks.</p></li>
+            <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-table" /></svg><h4>Read</h4><p>Boreholes, samples and tests as objects, tables or GIS layers.</p></li>
+            <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-swap" /></svg><h4>Convert</h4><p>AGS4 and DIGGS, both ways, with every loss reported.</p></li>
+            <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-diff" /></svg><h4>Compare</h4><p>What was added, removed or changed between two files.</p></li>
+            <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-spark" /></svg><h4>Test other software <span class="tag">Preview</span></h4><p>A conformance suite with evidence anyone can re-run.</p></li>
+            <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-lock" /></svg><h4>Safe by default</h4><p>Offline, hardened parsing. Can run fully in the browser.</p></li>
           </ul>
 
           <h3>Runs where your software runs</h3>
           <ul class="chips">
             <li>Command line</li>
-            <li>Python API</li>
-            <li>HTTP API (OpenAPI 3.1)</li>
-            <li>Container image</li>
-            <li>Desktop sidecar (JSON-RPC)</li>
-            <li>JavaScript client</li>
-            <li>In the browser (Pyodide)</li>
-            <li>AI assistants (MCP server)</li>
+            <li>Python</li>
+            <li>HTTP API</li>
+            <li>Container</li>
+            <li>Desktop sidecar</li>
+            <li>JavaScript</li>
+            <li>Browser</li>
+            <li>AI assistants (MCP)</li>
           </ul>
 
           <p class="actions">
@@ -304,8 +261,8 @@ pydiggs validate BH-01.xml</code></pre>
             <a class="btn" href="https://www.dx-plorer.com">DXplorer web app</a>
           </p>
           <p class="fine">
-            pyDIGGS is an independent open-source project. It is not an AGS-approved tool, and a conformance
-            result is not a certification by the DIGGS committee or the ASCE Geo-Institute.
+            An independent open-source project. Not an AGS-approved tool; a conformance result is not a
+            certification by the DIGGS committee or the ASCE Geo-Institute.
           </p>
         </div>
       </section>
@@ -327,6 +284,10 @@ pydiggs validate BH-01.xml</code></pre>
             <span class="year">2024</span>
             <span><strong><a href="https://www.readgeo.com/geostrata/december_2024_january_2025/MobilePagedArticle.action?articleId=2026607" rel="noopener">Transforming CQA Through Digital Innovation</a></strong><em><span class="kind">Article</span>GeoStrata, ASCE Geo-Institute · with Srinivasa S. Nadukuru</em></span>
           </li>
+        </ol>
+        <details class="more">
+          <summary>Show 3 more</summary>
+          <ol class="pubs">
           <li>
             <span class="year">2024</span>
             <span><strong><a href="https://www.nxtbook.com/dfi/DEEP-FOUNDATIONS/november-december-2024/index.php?startid=102" rel="noopener">Enhancing Deep Foundation Practices in DOT Projects</a></strong><em><span class="kind">Article</span>Deep Foundations, DFI · with Jesse G. Rauser and Gavin Gautreau</em></span>
@@ -339,7 +300,8 @@ pydiggs validate BH-01.xml</code></pre>
             <span class="year">2023</span>
             <span><strong><a href="https://doi.org/10.3723/hbos9079" rel="noopener">Improving the Quality of Geotechnical Datasets: A Rules-Based Approach</a></strong><em><span class="kind">Paper</span>Offshore Site Investigation and Geotechnics Conference · with Asitha I. Senanayake and Edward Lewis</em></span>
           </li>
-        </ol>
+          </ol>
+        </details>
         <h3>Selected talks and webinars</h3>
         <ol class="pubs">
           <li>
@@ -354,6 +316,10 @@ pydiggs validate BH-01.xml</code></pre>
             <span class="year">2026</span>
             <span><strong>Innovative Tools to Leverage Managed Data for Better Decisions During Site Characterization and Construction</strong><em><span class="kind">Talk</span>TRB Annual Meeting</em></span>
           </li>
+        </ol>
+        <details class="more">
+          <summary>Show 6 more</summary>
+          <ol class="pubs">
           <li>
             <span class="year">2025</span>
             <span><strong><a href="https://www.youtube.com/watch?v=o9tEiEo_lfM&amp;t=123s" rel="noopener">From Days to Seconds: Transforming Deep Foundation Engineering with Data-Accelerated Design</a></strong><em><span class="kind">Video</span>DFI “Deeper into Data” webinar series</em></span>
@@ -378,17 +344,14 @@ pydiggs validate BH-01.xml</code></pre>
             <span class="year">2020</span>
             <span><strong>Implementation of DIGGS in a Web Application for Interactive Data Visualization and Interpretation</strong><em><span class="kind">Demo</span>ASCE Geo-Institute · <a href="https://www.geoinstitute.org/special-projects/diggs/presentations/diggs-web-app-demo-part-1" rel="noopener">Part 1</a> · <a href="https://www.geoinstitute.org/special-projects/diggs/presentations/diggs-web-app-demo-part-2" rel="noopener">Part 2</a></em></span>
           </li>
-        </ol>
+          </ol>
+        </details>
       </section>
 
       <section class="wrap" id="about" aria-labelledby="about-title">
         <p class="eyebrow">About</p>
         <h2 id="about-title">Engineer first. Builder by habit.</h2>
-        <p class="lead narrow">
-          I am a licensed geotechnical engineer who designs and builds software and AI tools, which means
-          every solution starts from how foundations, slopes and site investigations are really designed,
-          checked and delivered.
-        </p>
+        <p class="lead narrow">A licensed geotechnical engineer who designs and builds software and AI tools, so every solution starts from how the engineering is really done.</p>
         <div class="cols">
           <div>
             <h3>Education and licence</h3>
@@ -433,6 +396,24 @@ pydiggs validate BH-01.xml</code></pre>
       const show = (choice) =>
         buttons.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.themeChoice === choice)));
       show(root.dataset.theme ?? 'system');
+      // Reveal sections as they scroll into view (skipped when the visitor prefers reduced motion).
+      const targets = document.querySelectorAll('main section > .wrap > *, main section.wrap > *, .hero-grid, .stats');
+      if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        const io = new IntersectionObserver(
+          (entries) =>
+            entries.forEach((e) => {
+              if (e.isIntersecting) {
+                e.target.classList.add('in');
+                io.unobserve(e.target);
+              }
+            }),
+          { rootMargin: '0px 0px -8% 0px' },
+        );
+        targets.forEach((t) => {
+          t.classList.add('reveal');
+          io.observe(t);
+        });
+      }
       buttons.forEach((b) =>
         b.addEventListener('click', () => {
           const choice = b.dataset.themeChoice;
