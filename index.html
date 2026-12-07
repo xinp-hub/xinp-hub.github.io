@@ -19,7 +19,7 @@
         if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t;
       } catch {}
     </script>
-    <link rel="stylesheet" href="./style.css?v=c3e23eae" />
+    <link rel="stylesheet" href="./style.css?v=bdeba25b" />
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
@@ -438,6 +438,32 @@
           io.observe(t);
         });
       }
+      // Mark the navigation link of the section being read.
+      const links = [...document.querySelectorAll('.nav nav a')];
+      const sections = links.map((a) => document.querySelector(a.getAttribute('href')));
+      let queued = false;
+      const mark = () => {
+        queued = false;
+        const line = innerHeight * 0.35;
+        let current = -1;
+        sections.forEach((s, i) => {
+          const box = s.getBoundingClientRect();
+          if (box.top <= line && box.bottom > line) current = i;
+        });
+        links.forEach((a, i) => {
+          if (i === current) a.setAttribute('aria-current', 'location');
+          else a.removeAttribute('aria-current');
+        });
+      };
+      const queue = () => {
+        if (!queued) {
+          queued = true;
+          requestAnimationFrame(mark);
+        }
+      };
+      addEventListener('scroll', queue, { passive: true });
+      addEventListener('resize', queue);
+      mark();
       buttons.forEach((b) =>
         b.addEventListener('click', () => {
           const choice = b.dataset.themeChoice;
