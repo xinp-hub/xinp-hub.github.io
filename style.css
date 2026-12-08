@@ -360,7 +360,7 @@ h4 {
 }
 .cards {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(17rem, 100%), 1fr));
   gap: 1rem;
   margin: 0;
   padding: 0;
@@ -429,7 +429,7 @@ h4 {
 }
 .pillars {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(18rem, 100%), 1fr));
   gap: 1rem;
   margin: 2.5rem 0 0;
   padding: 0;
@@ -495,7 +495,7 @@ h4 {
 }
 .cols {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(19rem, 100%), 1fr));
   gap: 0 3rem;
 }
 .list {
@@ -795,7 +795,7 @@ h1.name .cred {
 /* Icon tiles */
 .tiles {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(15rem, 100%), 1fr));
   gap: 1rem;
   margin: 0;
   padding: 0;
@@ -1024,7 +1024,7 @@ h1.name .cred {
   font-size: 12px;
 }
 .tiles.on-band {
-  grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(19rem, 100%), 1fr));
 }
 
 /* Where the work has been presented: replaces the number tiles */
@@ -1078,7 +1078,7 @@ h1.name .cred {
 }
 .tiles.three {
   margin-top: 2rem;
-  grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(17rem, 100%), 1fr));
 }
 .bridge {
   margin: 2rem 0 0;
@@ -1108,4 +1108,89 @@ h1.name .cred {
   display: flex;
   align-items: center;
   justify-content: space-between;
+}
+
+/* Menu for the section links on narrow screens */
+.menu {
+  display: none;
+  width: 44px;
+  height: 44px;
+  margin-left: auto;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: transparent;
+  color: var(--ink);
+  cursor: pointer;
+  place-items: center;
+}
+.menu svg {
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+}
+.menu .cross,
+.menu[aria-expanded='true'] .bars {
+  display: none;
+}
+.menu[aria-expanded='true'] .cross {
+  display: inline;
+}
+@media (max-width: 46rem) {
+  .nav {
+    gap: 0.625rem;
+  }
+  .menu {
+    display: grid;
+  }
+  .theme {
+    margin-left: 0;
+  }
+  .theme button {
+    padding: 0 0.625rem;
+  }
+  .nav nav {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    gap: 0;
+    margin: 0;
+    padding: 0.25rem 1.25rem 1rem;
+    background: var(--bg);
+    border-bottom: 1px solid var(--line);
+    box-shadow: 0 1.5rem 2rem -1.5rem rgb(0 0 0 / 0.35);
+    font-size: 1.0625rem;
+  }
+  .nav nav.open {
+    display: flex;
+  }
+  .nav nav a {
+    padding: 0.875rem 0 0.875rem 0.875rem;
+    border-bottom: 1px solid var(--line);
+    box-shadow: inset 3px 0 0 transparent;
+  }
+  .nav nav a:last-child {
+    border-bottom: 0;
+  }
+  .nav nav a[aria-current] {
+    box-shadow: inset 3px 0 0 var(--accent);
+  }
+}
+.brand {
+  white-space: nowrap;
+}
+@media (max-width: 23rem) {
+  .nav {
+    gap: 0.5rem;
+    padding-inline: 1rem;
+  }
+  .theme button {
+    padding: 0 0.4375rem;
+    font-size: 0.75rem;
+  }
 }

@@ -19,7 +19,7 @@
         if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t;
       } catch {}
     </script>
-    <link rel="stylesheet" href="./style.css?v=bdeba25b" />
+    <link rel="stylesheet" href="./style.css?v=9a24df56" />
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
@@ -50,7 +50,13 @@
 
     <header class="nav">
       <a class="brand" href="#top">Xin Peng<span>.</span></a>
-      <nav aria-label="Sections">
+      <button class="menu" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path class="bars" d="M4 7h16M4 12h16M4 17h16" />
+          <path class="cross" d="M6 6l12 12M18 6L6 18" />
+        </svg>
+      </button>
+      <nav id="site-nav" aria-label="Sections">
         <a href="#solutions">Solutions</a>
         <a href="#focus">Focus</a>
         <a href="#ai">AI</a>
@@ -464,6 +470,26 @@
       addEventListener('scroll', queue, { passive: true });
       addEventListener('resize', queue);
       mark();
+      // Menu for the section links on narrow screens.
+      const menu = document.querySelector('.menu');
+      const panel = document.getElementById('site-nav');
+      const setMenu = (open) => {
+        panel.classList.toggle('open', open);
+        menu.setAttribute('aria-expanded', String(open));
+      };
+      menu.addEventListener('click', () => setMenu(menu.getAttribute('aria-expanded') !== 'true'));
+      panel.addEventListener('click', (e) => {
+        if (e.target.closest('a')) setMenu(false);
+      });
+      addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && menu.getAttribute('aria-expanded') === 'true') {
+          setMenu(false);
+          menu.focus();
+        }
+      });
+      addEventListener('click', (e) => {
+        if (!e.target.closest('.nav')) setMenu(false);
+      });
       buttons.forEach((b) =>
         b.addEventListener('click', () => {
           const choice = b.dataset.themeChoice;
